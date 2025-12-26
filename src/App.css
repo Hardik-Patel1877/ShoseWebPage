@@ -1,0 +1,401 @@
+/* HeroSections */
+.hero-card {
+  background-color: #ffffff !important;
+  border-radius: 24px !important;
+  padding: 16px !important; 
+  max-width: 320px; 
+  width: 100%;
+}
+
+
+.image-container {
+  background-color: #f3f3f3; 
+  border-radius: 16px;
+  width: 100%;
+  aspect-ratio: 4 / 3; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card img {
+  width: 100%; 
+  height: auto;
+  object-fit: contain; 
+}
+
+
+.sale-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #3b82f6; 
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+/* Selling */
+.product-img-box {
+  position: relative;
+  width: 100%;              
+  height: 260px;
+  background: #f3f4f6;
+  border-radius: 16px;
+  overflow: hidden;         
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-img {
+  width: 100%;              
+  height: 100%;             
+  object-fit: cover;     
+  display: block;
+}
+
+
+/* KidsCollections */
+.kids-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 40px;
+    background-color: #ffffff;
+}
+
+.kids-content {
+    flex: 1;
+}
+
+.kids-content h1 {
+    font-size: 3.5rem;
+    font-weight: 400;
+    line-height: 1.1;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.kids-content p {
+    font-size: 1.2rem;
+    color: #4a4a4a;
+    margin-bottom: 30px;
+}
+
+.kids-image-container {
+    flex: 1;
+    background-color: #f3e5d0; 
+    border-radius: 40px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    padding: 0; 
+    min-height: 450px;
+    overflow: hidden; 
+}
+
+.kids-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    
+}
+
+@media (max-width: 1024px) {
+    .kids-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+    
+    .kids-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .kids-image-container {
+        width: 100%;
+        min-height: 350px;
+    }
+}
+
+
+
+/* Collections.css */
+.collection-card {
+    position: relative;
+    background-color: #e5e7eb; 
+    border-radius: 40px; 
+    aspect-ratio: 1 / 1.1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.collection-label {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-transform: uppercase;
+}
+
+
+@media (min-width: 768px) {
+    .collections-container {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+
+
+
+/* SustainabilitySection */
+.sustain-bg {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; 
+    background-image: url('https://static.wixstatic.com/media/c837a6_f4b16c06d8b5449c954a72eb34be2b4b~mv2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 20px 10%;
+}
+
+
+.sustain-bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(232, 220, 196, 0.4); 
+    z-index: 1;
+}
+
+.sustain-content-wrapper {
+    position: relative;
+    z-index: 2; 
+    width: 100%;
+}
+
+.sustain-title {
+    font-size: clamp(1.5rem, 4vw, 7.5rem);
+    font-weight: 800;
+    line-height: 0.9;
+    letter-spacing: -2px;
+    color: #1a1a1a;
+    text-transform: uppercase;
+}
+
+.sustain-desc {
+    max-width: 450px;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+/* Sustainability Section */
+.sustain-bg {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; 
+    background-image: url('https://static.wixstatic.com/media/c837a6_f4b16c06d8b5449c954a72eb34be2b4b~mv2.jpg');
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+}
+
+
+@media (max-width: 768px) {
+    .sustain-bg {
+        min-height: 60vh; 
+        padding: 20px 5px;
+        background-position: center center;
+        background-size: cover; 
+    }
+
+    .sustain-title {
+        font-size: 2.2rem !important; 
+        line-height: 1;
+        text-align: center;
+    }
+
+    .sustain-desc {
+        font-size: 0.95rem;
+        text-align: center;
+        margin: auto;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .sustain-bg {
+        min-height: 70vh;
+        padding: 60px 40px;
+    }
+}
+
+/* TestimonialsSection */
+.testi-wrapper {
+    background-color: #ffffff;
+    padding: 80px;
+    position: relative;
+    z-index: 3;
+}
+
+
+.testi-heading {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    color: #1a1a1a;
+}
+
+.testi-card {
+    background-color: #f6f6f6;
+    padding: 40px 30px;
+    border-radius: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.testi-quote {
+    color: #1e40af;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.testi-body {
+    color: #4b5563;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.testi-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.testi-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+@media (max-width: 1024px) {
+    .testi-wrapper { padding: 60px 5%; }
+}
+
+
+
+/* FooterSection */
+.footer-bg {
+    background-color: #1e1e1e; 
+    color: #ffffff;
+    border-radius: 0px; 
+}
+
+@media (min-width: 768px) {
+    .footer-bg {  
+        margin-left: 40px !important;
+        margin-right: 40px !important;
+        margin-bottom: 40px !important;
+        border-radius: 20px; 
+        padding: 60px 40px !important;
+    }
+}
+
+.quenx-text {
+    font-size: clamp(2rem, 8vw, 6rem);
+    font-weight: 700;
+    line-height: 0.8; 
+    letter-spacing: -2px;
+}
+
+.email-input-container {
+    border-bottom: 1px solid #ffffff;
+    margin-top: 1.5rem;
+}
+
+.email-input-container input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+.custom-check {
+    width: 18px;
+    height: 18px;
+    background: transparent;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+
+.quenx-text {
+  
+    font-size: clamp(rem, 10vw, 8rem);
+    font-weight: 700;
+    line-height: 0.8; 
+    letter-spacing: -2px;
+    margin: 0;
+}
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .footer-bg {
+        padding-left: 60px !important;
+        padding-right: 60px !important;
+        padding-bottom: 100px !important; 
+    }
+}
+.footer-link-item {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 300;
+    transition: opacity 0.2s;
+}
